@@ -1,0 +1,131 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+# SPDX-FileCopyrightText: 2026 Mirzobek İdiyev <idiyevmh@gmail.com>
+msgid ""
+msgstr ""
+"Project-Id-Version: kio6_perldoc\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-08 03:00+0000\n"
+"PO-Revision-Date: 2026-11-21 20:08+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lokalize 26.08.3\n"
+
+#: perldoc.cpp:72
+#, kde-format
+msgid ""
+"<html><head><title>No page requested</title><body>No page was requested.  "
+"You can search for:<ul><li>functions using perldoc:/functions/foo</li>\n"
+"\n"
+"<li>faq entries using perldoc:/faq/search_terms</li><li>All other perldoc "
+"documents using the name of the document, like<ul><li><a href='perldoc:/"
+"perlreftut'>perldoc:/perlreftut</a></li><li>or <a href='perldoc:/Net::"
+"HTTP'>perldoc:/Net::HTTP</a></li></ul></li></ul>\n"
+"\n"
+"</body></html>\n"
+msgstr ""
+"<html><head><title>Sahifa söralmadi</title><body>Heç qanday sahifa "
+"söralmadi.  Quyidagilarni qidirişingiz mumkin:<ul><li>funksiyalarni perldoc:/"
+"functions/foo orqali</li>\n"
+"\n"
+"<li>TSS yozuvlarini perldoc:/faq/search_terms orqali</li><li>Boşqa barça "
+"perldoc hujjatlarini hujjat nomi bilan, masalan:<ul><li><a href='perldoc:/"
+"perlreftut'>perldoc:/perlreftut</a></li><li>yoki <a href='perldoc:/Net::"
+"HTTP'>perldoc:/Net::HTTP</a></li></ul></li></ul>\n"
+"\n"
+"</body></html>\n"
+
+#: perldoc.cpp:91
+#, kde-format
+msgid ""
+"<html><head><title>No documentation for %1</title><body>Unable to find "
+"documentation for <b>%2</b></body></html>\n"
+msgstr ""
+"<html><head><title>%1 uçun hujjat yöq</title><body><b>%2</b> uçun hujjat "
+"topilmadi</body></html>\n"
+
+#: perldoc.cpp:138
+#, kde-format
+msgid "Error in perldoc"
+msgstr "perldocʼda xatolik"
+
+#: perldoc.cpp:178
+#, kde-format
+msgid "perldoc KIO worker"
+msgstr "perldoc KIO işçisi"
+
+#: perldoc.cpp:180
+#, kde-format
+msgid "KIO worker to provide access to perldoc documentation"
+msgstr "perldoc hujjatlariga kirişni taʼminlovçi KIO işçisi"
+
+#: perldoc.cpp:182
+#, kde-format
+msgid "Copyright 2007, 2008 Michael Pyne"
+msgstr "Mualliflik huquqi 2007, 2008 Michael Pyne"
+
+#: perldoc.cpp:183
+#, kde-format
+msgid "Uses Pod::HtmlEasy by M. P. Graciliano and Geoffrey Leach"
+msgstr ""
+"M. P. Graciliano va Geoffrey Leach tomonidan yaratilgan Pod::HtmlEasyʼdan "
+"foydalanadi"
+
+#: perldoc.cpp:185
+#, kde-format
+msgid "Michael Pyne"
+msgstr "Michael Pyne"
+
+#: perldoc.cpp:186
+#, kde-format
+msgid "Maintainer, port to KDE 4"
+msgstr "Taʼminotçi, KDE 4 ga ötkazuvçi"
+
+#: perldoc.cpp:189
+#, kde-format
+msgid "Bernd Gehrmann"
+msgstr "Bernd Gehrmann"
+
+#: perldoc.cpp:189
+#, kde-format
+msgid "Initial implementation"
+msgstr "Dastlabki amalga oşiriş"
+
+#: perldoc.cpp:190
+#, kde-format
+msgid "M. P. Graciliano"
+msgstr "M. P. Graciliano"
+
+#: perldoc.cpp:190
+#, kde-format
+msgid "Pod::HtmlEasy"
+msgstr "Pod::HtmlEasy"
+
+#: perldoc.cpp:191
+#, kde-format
+msgid "Geoffrey Leach"
+msgstr "Geoffrey Leach"
+
+#: perldoc.cpp:191
+#, kde-format
+msgid "Pod::HtmlEasy current maintainer"
+msgstr "Pod::HtmlEasy joriy taʼminotçisi"
+
+#: perldoc.cpp:192
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Mirzobek Idiyev"
+
+#: perldoc.cpp:192
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "idiyevmh@gmail.com"
