@@ -54,7 +54,7 @@ msgstr ""
 #: perldoc.cpp:138
 #, kde-format
 msgid "Error in perldoc"
-msgstr "perldocʼda xatolik"
+msgstr "perldocda xatolik"
 
 #: perldoc.cpp:178
 #, kde-format
@@ -75,7 +75,7 @@ msgstr "Mualliflik huquqi 2007, 2008 Michael Pyne"
 #, kde-format
 msgid "Uses Pod::HtmlEasy by M. P. Graciliano and Geoffrey Leach"
 msgstr ""
-"M. P. Graciliano va Geoffrey Leach tomonidan yaratilgan Pod::HtmlEasyʼdan "
+"M. P. Graciliano va Geoffrey Leach tomonidan yaratilgan Pod::HtmlEasydan "
 "foydalanadi"
 
 #: perldoc.cpp:185
